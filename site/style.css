@@ -108,11 +108,24 @@ p+p{margin-top:22px}
 .project-logo-link:hover{opacity:.85}
 .proof-detail h3{font-size:23px}
 .proof-detail p{font-size:14px;color:var(--muted);margin-top:20px}
-.process-grid{display:grid;grid-template-columns:.8fr 1fr;gap:110px;align-items:center}
-.process-photo img{border-radius:0;height:auto;aspect-ratio:auto;object-fit:contain}
+.process-section{--story-progress:0}
+.process-grid{display:grid;grid-template-columns:.8fr 1fr;gap:110px;align-items:start}
+.process-photo{position:sticky;top:130px}
+.process-photo-frame{position:relative;overflow:hidden;background:#0d0d0d;border:1px solid var(--line);isolation:isolate}
+.process-photo-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,#080808d9 100%);pointer-events:none;z-index:1}
+.process-photo img{border-radius:0;height:auto;aspect-ratio:auto;object-fit:contain;transform:scale(calc(1 + var(--story-progress)*.025));transform-origin:50% 45%;transition:transform .18s linear}
+.story-kicker,.story-counter,.story-progress{position:absolute;z-index:2}
+.story-kicker{top:22px;left:22px;color:#ddd9d2;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.story-counter{left:22px;bottom:25px;display:flex;align-items:baseline;gap:9px;color:var(--text);line-height:1}
+.story-counter strong{font-size:clamp(54px,6vw,82px);font-weight:500;letter-spacing:-.07em}
+.story-counter small{font-size:12px;color:#d0ccc5}
+.story-progress{left:22px;right:22px;bottom:15px;height:1px;background:#ffffff35;overflow:hidden}
+.story-progress i{display:block;width:100%;height:100%;background:var(--orange);transform:scaleX(var(--story-progress));transform-origin:left center}
+.process-copy>.eyebrow{margin-top:5px}
 .process-photo figcaption,.about-visual figcaption,.personal-strip figcaption{font-size:12px;line-height:1.6;color:var(--muted);margin-top:15px}
 .steps{margin-top:40px}
-.step{display:grid;grid-template-columns:33px 1fr;gap:24px;border-top:1px solid var(--line);padding:27px 0}
+.process-section .step{display:grid;grid-template-columns:33px 1fr;gap:24px;border-top:1px solid var(--line);padding:38px 0;min-height:min(48vh,440px);align-content:center;opacity:.3;transform:translateX(12px);transition:opacity .35s ease,transform .35s ease,border-color .35s ease}
+.process-section .step.is-active{opacity:1;transform:none;border-color:#ff951f88}
 .step .number{margin:3px 0 0}
 .step h3{font-size:22px}
 .step p{font-size:14px;color:var(--muted);margin-top:13px}
@@ -213,7 +226,7 @@ details p{font-size:14px;color:var(--muted);padding-top:19px;padding-right:25px}
   .service-row{grid-template-columns:24px 1fr 23px;gap:13px;padding:29px 0}.service-row h3{font-size:25px}
   .service-row p{grid-column:2;grid-row:2}.service-row .arrow{grid-column:3;grid-row:1}
   .offer-note{grid-template-columns:1fr;gap:25px}.proof-detail{padding:35px 0 0;border-left:0;border-top:1px solid var(--line)}
-  .quote blockquote{font-size:23px}.process-photo{order:2}.about-visual{max-width:550px;width:100%;margin-inline:auto}
+  .quote blockquote{font-size:23px}.process-photo{position:relative;top:auto;order:2}.process-photo img{transform:none}.story-kicker,.story-counter,.story-progress{display:none}.process-section .step{min-height:0;opacity:1;transform:none;padding:27px 0}.about-visual{max-width:550px;width:100%;margin-inline:auto}
   .personal-strip{margin-top:55px;grid-template-columns:1fr;gap:35px}
   .personal-strip figure:nth-child(3){grid-column:auto;display:block;margin-top:0}
   .personal-strip figure:nth-child(3) img{width:100%;max-width:420px}
@@ -227,4 +240,4 @@ details p{font-size:14px;color:var(--muted);padding-top:19px;padding-right:25px}
   .legal{padding-block:55px}.legal h1{font-size:39px}
 }
 @media(max-width:360px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:40px}.brand small{font-size:7px}.hero .actions{gap:18px}.contact-box{padding:22px}.contact-box .btn{font-size:11px;padding-inline:16px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.partner-track{transform:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.partner-track{transform:none!important}.process-section .step{opacity:1;transform:none}.process-photo img{transform:none}}
