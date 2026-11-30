@@ -1,3 +1,7 @@
+import { mountScrollReveals } from './scroll-reveal.js';
+
+mountScrollReveals();
+
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#navigation');
 if (toggle && nav) {
