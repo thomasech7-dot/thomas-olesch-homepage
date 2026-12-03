@@ -2,6 +2,8 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 const root = path.resolve('dist');
 const files = [];
+const canonicalOrigin = 'https://thomasoleschcopywriting.de';
+const legacyOrigin = 'https://thomas-olesch-homepage.vercel.app';
 async function walk(dir) {
   for (const e of await readdir(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
@@ -13,6 +15,8 @@ let references = 0;
 const fail = [];
 for (const file of files.filter(f => f.endsWith('.html'))) {
   const html = await readFile(file, 'utf8');
+  if (html.includes(legacyOrigin)) fail.push(`${file}: legacy Vercel URL remains`);
+  if (html.includes('rel="canonical"') && !html.includes(`rel="canonical" href="${canonicalOrigin}`)) fail.push(`${file}: canonical URL does not use the custom domain`);
   if ((html.match(/<h1[ >]/g)||[]).length !== 1) fail.push(`${file}: expected one h1`);
   if (!html.includes('lang="de"') || !html.includes('name="viewport"')) fail.push(`${file}: language or viewport missing`);
   for (const [,json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {

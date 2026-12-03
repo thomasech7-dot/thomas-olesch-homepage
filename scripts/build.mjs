@@ -2,7 +2,7 @@ import { cp, mkdir, rm, readFile, writeFile, readdir } from 'node:fs/promises';
 await rm('dist', { recursive: true, force: true });
 await mkdir('dist', { recursive: true });
 await cp('site', 'dist', { recursive: true });
-const siteUrl = process.env.SITE_URL || 'https://thomas-olesch-homepage.vercel.app';
+const siteUrl = 'https://thomasoleschcopywriting.de';
 const publish = process.env.SITE_PUBLISH !== 'false';
 if (publish && !siteUrl) throw new Error('SITE_URL is required for an indexable publication.');
 if (siteUrl) {

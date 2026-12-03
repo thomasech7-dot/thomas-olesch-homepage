@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thomas-olesch-homepage.vercel.app/sitemap.xml
+Sitemap: https://thomasoleschcopywriting.de/sitemap.xml

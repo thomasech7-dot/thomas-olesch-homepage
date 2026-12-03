@@ -4,5 +4,18 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "thomas-olesch-homepage\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://thomasoleschcopywriting.de/:path*",
+      "permanent": true
+    }
+  ]
 }
