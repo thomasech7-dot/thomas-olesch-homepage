@@ -18,9 +18,10 @@ if (siteUrl) {
       const route = path.replace(/^dist/, '').replace(/index.html$/, '');
       const canonical = new URL(route, base).href;
       if (entry.name !== '404.html') {
+        const pageImage = html.match(/<meta\b[^>]*\bproperty=["']og:image["'][^>]*\bcontent=["']([^"']+)["'][^>]*>/i)?.[1] || `${base.origin}/assets/thomas-studio.webp`;
         html = html.replace(/<link\b[^>]*\brel=["']canonical["'][^>]*>/gi, '')
           .replace(/<meta\b[^>]*\bproperty=["']og:(url|image)["'][^>]*>/gi, '');
-        html = html.replace('</head>', `<link rel="canonical" href="${canonical}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${base.origin}/assets/thomas-studio.webp"></head>`);
+        html = html.replace('</head>', `<link rel="canonical" href="${canonical}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${pageImage}"></head>`);
         const indexable = !/\/(impressum|datenschutz|demos)\//.test(route) && !/name="robots" content="noindex/.test(html);
         if (indexable) urls.push(canonical);
         if (!publish && indexable) html = html.replace('index,follow', 'noindex,follow');
@@ -36,4 +37,5 @@ if (siteUrl) {
   await writeFile('dist/robots.txt', 'User-agent: *\nAllow: /\n');
 }
 console.log('Static website built in dist. No runtime dependencies.');
+
 

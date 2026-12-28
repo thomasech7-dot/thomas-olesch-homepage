@@ -1481,3 +1481,20 @@ html.motion-ready .wipe-media{clip-path:inset(0 calc(7% * (1 - var(--wipe,1))) 0
 /* Let narrow grid columns wrap long German headings without page overflow. */
 .split-title>*,.service-row>*{min-width:0}
 @media(max-width:760px){.services h2{font-size:clamp(34px,10.5vw,62px);overflow-wrap:anywhere}}
+
+
+/* Original editorial photographs, served locally in two sizes. */
+.article-cover{margin:38px 0 0;overflow:hidden;border-radius:12px;background:#e6e6e0}
+.article-cover-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;max-height:560px}
+.journal-row-photo{grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:start}
+.journal-photo{display:block;overflow:hidden;border-radius:12px;background:var(--panel)}
+.journal-thumbnail,.journal-teaser-image{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.journal-copy{min-width:0}
+.journal-copy .journal-topic{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin:0 0 16px}
+.journal-copy .journal-topic span{display:inline;margin:0}
+.journal-teaser-image{margin-top:16px;border-radius:10px}
+.blog-photo-credit{display:block;margin-top:5px}
+.blog-photo-credit a{text-decoration:underline;text-underline-offset:3px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.journal-thumbnail,.journal-teaser-image{transition:filter .2s ease}.journal-photo:hover .journal-thumbnail,.journal-teasers>a:hover .journal-teaser-image{filter:brightness(.92)}}
+@media(max-width:760px){.journal-row-photo{grid-template-columns:1fr;gap:20px}.article-cover{margin-top:26px;border-radius:8px}.article-cover-img{aspect-ratio:4/3}.journal-copy .journal-topic{margin-bottom:10px}}
+@media print{.article-cover{max-width:85%;break-inside:avoid}.blog-photo-credit{display:none}}
