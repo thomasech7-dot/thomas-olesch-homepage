@@ -28,3 +28,4 @@ Geprüft wird der sichtbare Hauptinhalt der Startseite und vier Leistungsseiten.
 | social-media/index.html | 400 | 0 | 0 | 0 | 0 |
 
 Diese Zählung ist eine formale Kontrolle und kein Qualitäts- oder Urheberschaftsnachweis. Die Nutzerwirkung lässt sich erst nach Veröffentlichung und mit echten Besucherreaktionen beurteilen.
+

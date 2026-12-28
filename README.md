@@ -41,3 +41,4 @@ Build und Offline-Check sind bestanden (8 Seiten, 159 interne Verweise). Die vor
 ## Angebotsentscheidung
 
 Webdesign und Copywriting bilden den Kern. SEO/GEO, E-Mail-Marketing sowie Social Media und Content ergänzen die Website. Preise und Lieferzeiten werden auf Projektbasis vereinbart. Technische E-Mail-Einrichtung, laufende Veröffentlichung und Anzeigenmanagement sind nur bei gesonderter Vereinbarung enthalten.
+

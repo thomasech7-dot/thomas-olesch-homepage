@@ -28,3 +28,4 @@ Die permanente Vercel-Adresse zeigt die Homepage im ausgewählten Studio-Minimal
 Der neue Quellstand vom 11. Oktober 2026 enthält die ausgewählte Gestaltung und Originalfotos ohne CSS-Beschnitt. Offline geprüft: 8 Seiten, 159 interne Verweise, JSON-LD gültig. Build erfolgreich. Der Stand ist per Git-Deploy live und wurde im Desktop-Browser visuell geprüft.
 
 Der frühere ZIP-Upload auf /new/drop wurde angenommen (23 Dateien). Der Versuch mit dem bestehenden Projektnamen wurde mit „Project already exists“ abgelehnt und hat kein weiteres Projekt angelegt. Die dauerhafte Lösung ist jetzt die Git-Verbindung zum bestehenden Projekt.
+

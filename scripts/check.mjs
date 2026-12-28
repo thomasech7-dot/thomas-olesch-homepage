@@ -41,3 +41,4 @@ for (const file of files.filter(f => f.endsWith('.html'))) {
 }
 if (fail.length) {console.error(fail.join('\n')); process.exit(1);}
 console.log(`${files.filter(f=>f.endsWith('.html')).length} pages checked; ${references} internal links and assets resolve; structured data valid.`);
+
