@@ -7,6 +7,21 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/demos/king-kong/",
+      "destination": "https://www.kingkonggrowsystems.com/",
+      "permanent": false
+    },
+    {
+      "source": "/demos/king-kong/ansicht/",
+      "destination": "https://www.kingkonggrowsystems.com/",
+      "permanent": false
+    },
+    {
+      "source": "/demos/lukas/ansicht/",
+      "destination": "https://www.lukas-kazimierski.de/",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -19,4 +34,3 @@
     }
   ]
 }
-
