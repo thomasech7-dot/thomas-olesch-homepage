@@ -310,7 +310,7 @@ p + p {
 .partner-inner p {
   font-size: 12px;
   color: var(--muted);
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   text-transform: none;
   line-height: 1.5;
 }
@@ -428,7 +428,7 @@ p + p {
 .number {
   font-size: 12px;
   color: var(--orange);
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   margin-bottom: 26px;
   display: block;
 }
