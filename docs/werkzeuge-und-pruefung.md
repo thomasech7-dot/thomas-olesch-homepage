@@ -22,3 +22,9 @@ Stand: 28.12.2026.
 - Keine 21st-Komponentengenerierung und kein kostenpflichtiger 21st-Dienst verwendet.
 - Keine echten iPhone-/Safari-Messungen und keine privaten Search-Console-Daten verfügbar.
 - Projekt-Demos sind als Beispiele gekennzeichnet und stehen auf noindex. Sie führen keine Bestellungen oder Anfragen aus.
+
+## Abschlussprüfung
+- 21st CLI: 22 Dateien geprüft; 0 Fehler, 0 Warnungen, 76 informative Hinweise zu Farbwerten. Auch Token-Definitionen werden als Hinweis markiert; keine pauschale automatische Ersetzung.
+- Browser: Startseite bei 320 und 768 Pixel Rahmenbreite, Blogartikel und Brand Design bei 390 Pixel geprüft. Keine horizontale Seitenüberbreite nach Korrektur der Serviceüberschrift. Das Menü öffnet sich und der Blog-Link navigiert erfolgreich.
+- Desktop-Vorschau und Demo-Umschalter visuell geprüft. Scrollgebundener Bildeffekt aktiv.
+- Test-Hilfsseite vor Veröffentlichung entfernt.
