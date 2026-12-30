@@ -1,3 +1,15 @@
+# Homepage veröffentlichen
+
+## 30. Dezember 2026
+
+Die aktuelle Website liegt in `website/`. Der ältere Ordner `site/` gehört zur früheren Fassung.
+
+Mit `npm run build` kopiert das Projekt die Website nach `dist/` und prüft zentrale Seiten und lokale Links. Die Weiterleitungen stehen in `vercel.json`.
+
+Vercel ist wieder mit dem Repository verbunden. Nach Änderungen auf `main` den Produktionsstatus und die betroffenen Seiten unter https://thomasoleschcopywriting.de/ prüfen.
+
+---
+
 # Veröffentlichung auf Vercel
 
 Datum: 11. Oktober 2026
